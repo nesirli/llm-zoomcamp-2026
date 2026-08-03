@@ -19,7 +19,7 @@ LLM Zoomcamp teaches the engineering side of large language models: how to build
 | 03 | [Orchestration](./03-orchestration/) | ✅ |
 | 04 | [Evaluation](./04-evaluation/) | ✅ |
 | 05 | [Monitoring](./05-monitoring/) | ✅ |
-| 06 | [Project](./06-project/) | 🔜 |
+| 06 | [Project](./06-project/) | ✅ |
 
 ## Repository Structure
 
@@ -47,7 +47,9 @@ Each numbered module also has its own `notes.md` write-up and a `homework/` fold
 
 ## Final Project
 
-The course capstone, [MetaScholar](https://github.com/nesirli/metascholar), lives in its own repo rather than nested here — see [`06-project/`](./06-project/) for a pointer. It's a RAG pipeline over PubMed metagenomics literature, built with a searchable knowledge base, evaluation, a user-facing interface, and a monitoring layer.
+The course capstone, [MetaScholar](https://github.com/nesirli/meta-scholar), lives in its own repo rather than nested here — see [`06-project/`](./06-project/) for a pointer. It's a RAG pipeline over PubMed metagenomics literature: hybrid (keyword + pgvector) retrieval, cited answers, LLM-as-a-judge evaluation, a Streamlit interface, and a monitoring dashboard.
+
+**Live demo:** https://nasirnesirli.com/portfolio/metascholar (`admin` / `password`)
 
 ## Official Resources
 
