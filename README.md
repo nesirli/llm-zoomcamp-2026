@@ -1,6 +1,6 @@
-# LLM Zoomcamp 2026 — Nasir Nesirli
+# LLM Zoomcamp 2026, Nasir Nesirli
 
-My coursework, notes, and project for [LLM Zoomcamp](https://github.com/DataTalks-Club/llm-zoomcamp) — a free 10-week course by [DataTalks.Club](https://datatalks.club) on building production-ready LLM applications.
+My coursework, notes, and project for [LLM Zoomcamp](https://github.com/DataTalks-Club/llm-zoomcamp), a free 10-week course by [DataTalks.Club](https://datatalks.club) on building production-ready LLM applications.
 
 ## About the Course
 
@@ -30,7 +30,7 @@ llm-zoomcamp/
 ├── 03-orchestration/       # AI orchestration and pipelines (Prefect)
 ├── 04-evaluation/          # LLM-as-a-Judge, retrieval metrics
 ├── 05-monitoring/          # Postgres logging, Streamlit dashboard, Grafana
-├── 06-project/             # Final project — points to a standalone repo
+├── 06-project/             # Final project (points to a standalone repo)
 └── zoomcamp/               # Shared package (RAG helpers, ingest, eval utils) used across modules
 ```
 
@@ -47,9 +47,9 @@ Each numbered module also has its own `notes.md` write-up and a `homework/` fold
 
 ## Final Project
 
-The course capstone, [MetaScholar](https://github.com/nesirli/meta-scholar), lives in its own repo rather than nested here — see [`06-project/`](./06-project/) for a pointer. It's a RAG pipeline over PubMed metagenomics literature: hybrid (keyword + pgvector) retrieval, cited answers, LLM-as-a-judge evaluation, a Streamlit interface, and a monitoring dashboard.
+The course capstone, [MetaScholar](https://github.com/nesirli/meta-scholar), lives in its own repo rather than nested here. See [`06-project/`](./06-project/) for a pointer. It's a RAG pipeline over PubMed metagenomics literature: hybrid (keyword + pgvector) retrieval, cited answers, LLM-as-a-judge evaluation, a Streamlit interface, and a monitoring dashboard.
 
-**Live demo:** https://nasirnesirli.com/portfolio/metascholar (`admin` / `password`)
+**Live demo:** https://nasirnesirli.com/portfolio/metascholar/app (`admin` / `password`)
 
 ## Official Resources
 
