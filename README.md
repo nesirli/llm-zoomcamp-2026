@@ -2,13 +2,15 @@
 
 My coursework, notes, and project for [LLM Zoomcamp](https://github.com/DataTalks-Club/llm-zoomcamp), a free 10-week course by [DataTalks.Club](https://datatalks.club) on building production-ready LLM applications.
 
+[![LLM Zoomcamp 2026 — Statement of Accomplishment](./certificate.png)](./certificate.pdf)
+
 ## About the Course
 
 LLM Zoomcamp teaches the engineering side of large language models: how to build retrieval-augmented generation (RAG) pipelines, implement vector and hybrid search, evaluate model outputs, and monitor live systems. The focus is on practical methods that make LLM-powered applications predictable and maintainable.
 
 **Cohort:** June 2026 (live)  
 **Format:** Pre-recorded lectures + weekly homework + final project  
-**Certificate:** Awarded after completing the final project and peer-reviewing 3 others
+**Certificate:** [Earned](./certificate.pdf) — awarded after completing the final project and peer-reviewing 3 others
 
 ## Curriculum
 
